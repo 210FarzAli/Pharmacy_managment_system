@@ -1,0 +1,501 @@
+medicine_id,brand_name,formula_name,strength,medicine_type,category,manufacturer,batch_no,expiry_date,price,stock_quantity,supplier_id
+1,Zafamether,Artemether ,40 mg/ml ,injection,Analgesic,Zafa 30,BTCH-7744,2028-04-02,1664.69,232,30
+2,Zestril,Lisinopril ,10 mg ,tablet,Analgesic,CCL 14,BTCH-9491,2028-04-03,1322.13,12,14
+3,Zestril,Paracetamol ,500 mg ,tablet,NSAID,Zafa 73,BTCH-2596,2028-04-04,1317.42,107,73
+4,Coartem,Artemether ,20/120 mg ,tablet,Antibiotic,Sanofi 47,BTCH-2377,2028-04-05,1405.43,299,47
+5,Disprol,Paracetamol,500 mg ,tablet,Analgesic,Sami 27,BTCH-8592,2028-04-06,1765.5,32,27
+6,Lisopril,Lisinopril ,10 mg ,tablet,Antidiabetic,Amson 39,BTCH-9809,2028-04-07,62.66,100,39
+7,Panadol,Paracetamol ,500 mg ,tablet,NSAID,Bayer 37,BTCH-3527,2028-04-08,137.01,419,37
+8,Lipitor,Atorvastatin ,20 mg ,tablet,Antimalarial,Sanofi 70,BTCH-9979,2028-04-09,1045.54,223,70
+9,Atorva,Atorvastatin ,20 mg ,tablet,Antimalarial,Getz Pharma 3,BTCH-7283,2028-04-10,280.85,466,3
+10,Amoxil,Amoxicillin,500 mg ,capsule,Antihypertensive,Pfizer 51,BTCH-6544,2028-04-11,1191.33,213,51
+11,Cipro,Ciprofloxacin ,500 mg,tablet,NSAID,Sami 43,BTCH-1209,2028-04-12,256.97,308,43
+12,Zithromax,Azithromycin ,500 mg,tablet,NSAID,GSK 65,BTCH-4718,2028-04-13,80.5,27,65
+13,Lipitor,Atorvastatin ,20 mg,tablet,Antibiotic,GSK 25,BTCH-4124,2028-04-14,763.65,302,25
+14,Zafamether,Artemether ,40 mg/ml,injection,Antibiotic,GSK 65,BTCH-6677,2028-04-15,991.41,90,65
+15,Brufen,Ibuprofen ,400 mg,tablet,Antihypertensive,GSK 28,BTCH-8203,2028-04-16,58.83,217,28
+16,Panadol,Paracetamol ,500 mg,tablet,NSAID,Platinum 35,BTCH-4294,2028-04-17,376.54,153,35
+17,Losec,Omeprazole ,20 mg,capsule,Antacid,Sanofi 47,BTCH-8188,2028-04-18,997.85,347,47
+18,Zestril,Lisinopril ,10 mg,tablet,Analgesic,Bosch 24,BTCH-9776,2028-04-19,1916.57,169,24
+19,Coartem,Artemether ,20/120 mg,tablet,Analgesic,Herbion 2,BTCH-9356,2028-04-20,686.21,369,2
+20,Amoxil,Amoxicillin,500 mg,capsule,Analgesic,Getz Pharma 3,BTCH-7053,2028-04-21,394.49,167,3
+21,Zestril,Lisinopril ,10 mg,tablet,Antihypertensive,Ferozsons 89,BTCH-1017,2028-04-22,1567.83,464,89
+22,Zithromax,Azithromycin,500 mg,tablet,NSAID,Herbion 63,BTCH-8624,2028-04-23,83.66,120,63
+23,Glucophage,Metformin,500 mg,tablet,NSAID,Zafa 61,BTCH-1850,2028-04-24,679.78,268,61
+24,Amoxil,Amoxicillin,500 mg,capsule,Antimalarial,Herbion 16,BTCH-2896,2028-04-25,1956.18,324,16
+25,Coartem,Artemether,20/120 mg,tablet,Antibiotic,Sami 42,BTCH-2054,2028-04-26,52.82,480,42
+26,Cipro,Ciprofloxacin,500 mg,tablet,NSAID,Bosch 38,BTCH-9521,2028-04-27,1679.04,211,38
+27,Amoxil,Amoxicillin,500 mg,capsule,Antidiabetic,Highnoon 52,BTCH-7296,2028-04-28,416.51,182,52
+28,Zestril,Lisinopril,10 mg,tablet,NSAID,Sami 27,BTCH-2121,2028-04-29,1611.42,304,27
+29,Losec,Omeprazole,20 mg,capsule,Antihypertensive,Martin Dow 46,BTCH-1520,2028-04-30,682.55,261,46
+30,Brufen,Ibuprofen,400 mg,tablet,Antibiotic,Highnoon 4,BTCH-8614,2028-05-01,1178.8,71,4
+31,Glucophage,Metformin,500 mg,tablet,Antihypertensive,Hilton 81,BTCH-5489,2028-05-02,1698.27,417,81
+32,Disprol,Paracetamol,500 mg,tablet,Antimalarial,Zafa 23,BTCH-2285,2028-05-03,276.78,470,23
+33,Zithromax,Azithromycin,500 mg,tablet,Analgesic,Martin Dow 67,BTCH-1450,2028-05-04,537.86,17,67
+34,Losec,Omeprazole,20 mg,capsule,Antimalarial,Platinum 5,BTCH-1250,2028-05-05,1117.99,59,5
+35,Zithromax,Azithromycin ,500 mg,tablet,Antimalarial,Searle 20,BTCH-9579,2028-05-06,599.7,191,20
+36,Coartem,Artemether ,20/120 mg,tablet,Antacid,Platinum 49,BTCH-2897,2028-05-07,1823.29,2,49
+37,Losec,Omeprazole ,20 mg,capsule,Antacid,CCL 53,BTCH-1797,2028-05-08,1140.32,112,53
+38,Brufen,Ibuprofen ,400 mg,tablet,Antibiotic,Zafa 50,BTCH-4120,2028-05-09,838.02,357,50
+39,Disprol,Paracetamol ,500 mg,tablet,Analgesic,CCL 14,BTCH-6332,2028-05-10,89.65,73,14
+40,Amoxil,Amoxicillin ,500 mg,capsule,Antihypertensive,Zafa 73,BTCH-8422,2028-05-11,1547,228,73
+41,Disprol,Paracetamol,500 mg,tablet,Analgesic,Sanofi 47,BTCH-3944,2028-05-12,454.38,285,47
+42,Coartem,Artemether ,20/120 mg,tablet,Antihypertensive,Ferozsons 89,BTCH-5368,2028-05-13,940.91,181,89
+43,Panadol,Paracetamol ,500 mg,tablet,Antimalarial,Sanofi 88,BTCH-8732,2028-05-14,991.58,461,88
+44,Disprol,Paracetamol ,500 mg,tablet,Antimalarial,Herbion 2,BTCH-8071,2028-05-15,1978.31,490,2
+45,Glucophage,Metformin ,500 mg,tablet,Antacid,Martin Dow 33,BTCH-1557,2028-05-16,1606.14,253,33
+46,Losec,Omeprazole ,20 mg,capsule,Antimalarial,Hilton 36,BTCH-1279,2028-05-17,1948.58,330,36
+47,Losec,Omeprazole ,20 mg,capsule,Analgesic,Getz Pharma 86,BTCH-5980,2028-05-18,1282.46,144,86
+48,Losec,Omeprazole ,20 mg,capsule,NSAID,Ferozsons 89,BTCH-2499,2028-05-19,915.28,424,89
+49,Cipro,Ciprofloxacin ,500 mg,tablet,Antacid,Platinum 78,BTCH-4547,2028-05-20,1007.51,220,78
+50,Glucophage,Metformin ,500 mg,tablet,Antihypertensive,Getz Pharma 86,BTCH-4055,2028-05-21,1133.65,75,86
+51,Losec,Omeprazole ,20 mg,capsule,Antacid,Herbion 63,BTCH-1207,2028-05-22,254.35,412,63
+52,Glucophage,Metformin ,500 mg,tablet,Antihypertensive,Sanofi 47,BTCH-2651,2028-05-23,170.35,99,47
+53,Amoxil,Amoxicillin ,500 mg,capsule,Antacid,Amson 39,BTCH-5193,2028-05-24,1819.78,54,39
+54,Cipro,Ciprofloxacin ,500 mg,tablet,Antidiabetic,Sanofi 57,BTCH-2980,2028-05-25,338.58,500,57
+55,Brufen,Ibuprofen ,400 mg,tablet,NSAID,Sami 11,BTCH-8567,2028-05-26,1769.85,275,11
+56,Cipro,Ciprofloxacin ,500 mg,tablet,Antacid,Herbion 16,BTCH-7356,2028-05-27,1833.92,184,16
+57,Brufen,Ibuprofen ,400 mg,tablet,Analgesic,Herbion 85,BTCH-3226,2028-05-28,698.16,180,85
+58,Zithromax,Azithromycin ,500 mg,tablet,Antihypertensive,Herbion 8,BTCH-2203,2028-05-29,1058.36,138,8
+59,Lipitor,Atorvastatin ,20 mg,tablet,NSAID,Bayer 68,BTCH-4614,2028-05-30,1774.42,232,68
+60,Zithromax,Azithromycin ,500 mg,tablet,Antacid,Hilton 36,BTCH-6463,2028-05-31,776.97,366,36
+61,Disprol,Paracetamol ,500 mg,tablet,Analgesic,GSK 28,BTCH-6344,2028-06-01,1872.45,268,28
+62,Losec,Omeprazole ,20 mg,capsule,Antidiabetic,Ferozsons 64,BTCH-5415,2028-06-02,105.07,93,64
+63,Losec,Omeprazole ,20 mg,capsule,Antacid,Sanofi 70,BTCH-3981,2028-06-03,868.39,60,70
+64,Glucophage,Metformin ,500 mg,tablet,Antibiotic,Pfizer 71,BTCH-5982,2028-06-04,1940.88,332,71
+65,Lisopril,Lisinopril ,10 mg,tablet,Antihypertensive,Hilton 81,BTCH-1128,2028-06-05,176.54,272,81
+66,Atorva,Atorvastatin ,20 mg,tablet,Antidiabetic,Amson 32,BTCH-3374,2028-06-06,1623.43,439,32
+67,Zafamether,Artemether ,40 mg/ml,injection,Antihypertensive,Efroze 29,BTCH-1620,2028-06-07,155.72,28,29
+68,Glucophage,Metformin ,500 mg,tablet,Antacid,Amson 32,BTCH-8841,2028-06-08,109.89,370,32
+69,Glucophage,Metformin ,500 mg,tablet,NSAID,Bosch 24,BTCH-9147,2028-06-09,975.33,22,24
+70,Glucophage,Metformin ,500 mg,tablet,Antihypertensive,Efroze 29,BTCH-2350,2028-06-10,1277.29,96,29
+71,Disprol,Paracetamol ,500 mg,tablet,Antidiabetic,Amson 32,BTCH-7623,2028-06-11,925.7,204,32
+72,Losec,Omeprazole ,20 mg,capsule,Analgesic,Searle 10,BTCH-1039,2028-06-12,1580.4,103,10
+73,Zithromax,Azithromycin ,500 mg,tablet,NSAID,Martin Dow 33,BTCH-6302,2028-06-13,512.18,78,33
+74,Cipro,Ciprofloxacin ,500 mg,tablet,NSAID,GSK 25,BTCH-6582,2028-06-14,348.8,411,25
+75,Brufen,Ibuprofen ,400 mg,tablet,Antidiabetic,Amson 32,BTCH-2963,2028-06-15,1822.4,252,32
+76,Lisopril,Lisinopril ,10 mg,tablet,NSAID,CCL 60,BTCH-3423,2028-06-16,482.32,180,60
+77,Cipro,Ciprofloxacin ,500 mg,tablet,Antimalarial,Sami 42,BTCH-1224,2028-06-17,641.22,91,42
+78,Brufen,Ibuprofen ,400 mg,tablet,Antidiabetic,Sami 11,BTCH-5623,2028-06-18,1886.6,422,11
+79,Coartem,Artemether ,20/120 mg,tablet,Analgesic,Hilton 77,BTCH-4402,2028-06-19,1999.15,484,77
+80,Cipro,Ciprofloxacin ,500 mg,tablet,NSAID,GSK 62,BTCH-9473,2028-06-20,1971.07,354,62
+81,Amoxil,Amoxicillin ,500 mg,capsule,NSAID,Platinum 5,BTCH-9566,2028-06-21,1990.35,379,5
+82,Zithromax,Azithromycin ,500 mg,tablet,NSAID,Amson 66,BTCH-1434,2028-06-22,307.87,426,66
+83,Lipitor,Atorvastatin ,20 mg,tablet,Antacid,CCL 12,BTCH-2783,2028-06-23,208.83,473,12
+84,Disprol,Paracetamol ,500 mg,tablet,Antihypertensive,Ferozsons 31,BTCH-3850,2028-06-24,1375.9,418,31
+85,Amoxil,Amoxicillin ,500 mg,capsule,Antimalarial,Bosch 82,BTCH-6882,2028-06-25,363.05,299,82
+86,Zithromax,Azithromycin ,500 mg,tablet,Antidiabetic,Bayer 68,BTCH-3159,2028-06-26,876.94,146,68
+87,Zithromax,Azithromycin ,500 mg,tablet,Antidiabetic,Bosch 38,BTCH-2742,2028-06-27,1271.36,167,38
+88,Lipitor,Atorvastatin ,20 mg,tablet,Antacid,Amson 39,BTCH-7841,2028-06-28,1120.17,138,39
+89,Brufen,Ibuprofen ,400 mg,tablet,Antidiabetic,Bosch 24,BTCH-3677,2028-06-29,1858.11,18,24
+90,Zestril,Lisinopril ,10 mg,tablet,Antimalarial,Zafa 73,BTCH-9402,2028-06-30,1522.35,280,73
+91,Cipro,Ciprofloxacin ,500 mg,tablet,Antihypertensive,CCL 14,BTCH-8305,2028-07-01,1811.95,413,14
+92,Brufen,Ibuprofen ,400 mg,tablet,NSAID,Platinum 5,BTCH-2186,2028-07-02,592.13,152,5
+93,Cipro,Ciprofloxacin ,500 mg,tablet,Antimalarial,Highnoon 54,BTCH-5583,2028-07-03,813.43,241,54
+94,Brufen,Ibuprofen ,400 mg,tablet,Antimalarial,Herbion 63,BTCH-9096,2028-07-04,478.81,211,63
+95,Zafamether,Artemether ,40 mg/ml,injection,Antibiotic,Ferozsons 87,BTCH-2630,2028-07-05,849.75,26,87
+96,Zithromax,Azithromycin ,500 mg,tablet,NSAID,Bosch 24,BTCH-1250,2028-07-06,401.89,438,24
+97,Cipro,Ciprofloxacin ,500 mg,tablet,Antimalarial,Bayer 59,BTCH-8258,2028-07-07,1984.45,230,59
+98,Atorva,Atorvastatin ,20 mg,tablet,NSAID,Zafa 73,BTCH-9632,2028-07-08,1643.75,299,73
+99,Losec,Omeprazole ,20 mg,capsule,Antidiabetic,Bayer 45,BTCH-3654,2028-07-09,1265.6,383,45
+100,Cipro,Ciprofloxacin ,500 mg,tablet,Antimalarial,Amson 66,BTCH-2638,2028-07-10,566.98,316,66
+101,Brufen,Ibuprofen ,400 mg,tablet,Analgesic,Martin Dow 46,BTCH-3810,2028-07-11,1691.64,89,46
+102,Zithromax,Azithromycin ,500 mg,tablet,Antacid,Searle 10,BTCH-7139,2028-07-12,605.88,92,10
+103,Disprol,Paracetamol ,500 mg,tablet,Analgesic,Bosch 82,BTCH-3648,2028-07-13,170.93,414,82
+104,Lisopril,Lisinopril ,10 mg,tablet,Antacid,GSK 9,BTCH-8558,2028-07-14,1211.86,314,9
+105,Zithromax,Azithromycin ,500 mg,tablet,Antacid,CCL 53,BTCH-4428,2028-07-15,657.2,62,53
+106,Brufen,Ibuprofen ,400 mg,tablet,Antimalarial,Bosch 38,BTCH-1099,2028-07-16,1269.73,24,38
+107,Zithromax,Azithromycin ,500 mg,tablet,Antibiotic,Sami 43,BTCH-7661,2028-07-17,1380.8,140,43
+108,Panadol,Paracetamol ,500 mg,tablet,Antidiabetic,Searle 19,BTCH-3125,2028-07-18,667.11,108,19
+109,Lipitor,Atorvastatin ,20 mg,tablet,Antihypertensive,Sami 1,BTCH-6696,2028-07-19,778.8,169,1
+110,Zithromax,Azithromycin ,500 mg,tablet,Antimalarial,Hilton 26,BTCH-1581,2028-07-20,1587.68,331,26
+111,Brufen,Ibuprofen ,400 mg,tablet,Analgesic,Ferozsons 64,BTCH-7337,2028-07-21,295.52,109,64
+112,Brufen,Ibuprofen ,400 mg,tablet,Antidiabetic,GSK 62,BTCH-1066,2028-07-22,437.28,187,62
+113,Cipro,Ciprofloxacin ,500 mg,tablet,NSAID,Zafa 55,BTCH-5444,2028-07-23,1703.57,357,55
+114,Losec,Omeprazole ,20 mg,capsule,Antibiotic,Getz Pharma 3,BTCH-4160,2028-07-24,1120.78,425,3
+115,Brufen,Ibuprofen ,400 mg,tablet,Antacid,Getz Pharma 86,BTCH-4769,2028-07-25,1223.57,86,86
+116,Zithromax,Azithromycin ,500 mg,tablet,NSAID,Sami 11,BTCH-2923,2028-07-26,1507.06,257,11
+117,Zafamether,Artemether ,40 mg/ml,injection,Analgesic,Herbion 17,BTCH-1399,2028-07-27,256.23,381,17
+118,Zithromax,Azithromycin ,500 mg,tablet,Antidiabetic,Zafa 23,BTCH-5066,2028-07-28,1178.1,215,23
+119,Glucophage,Metformin ,500 mg,tablet,Antidiabetic,Sami 27,BTCH-4106,2028-07-29,1000.94,220,27
+120,Losec,Omeprazole ,20 mg,capsule,Antidiabetic,Ferozsons 90,BTCH-8780,2028-07-30,423.14,50,90
+121,Atorva,Atorvastatin ,20 mg,tablet,Antibiotic,Bosch 18,BTCH-8008,2028-07-31,1429.94,389,18
+122,Amoxil,Amoxicillin ,500 mg,capsule,NSAID,Zafa 23,BTCH-2917,2028-08-01,781.69,46,23
+123,Glucophage,Metformin ,500 mg,tablet,Antacid,CCL 69,BTCH-7255,2028-08-02,1399.38,60,69
+124,Zafamether,Artemether ,40 mg/ml,injection,NSAID,Herbion 17,BTCH-3583,2028-08-03,1430.83,323,17
+125,Zithromax,Azithromycin ,500 mg,tablet,Antibiotic,Bosch 82,BTCH-1095,2028-08-04,154.21,231,82
+126,Coartem,Artemether ,20/120 mg,tablet,Antacid,Amson 66,BTCH-8278,2028-08-05,1794.71,187,66
+127,Coartem,Artemether ,20/120 mg,tablet,Antacid,GSK 25,BTCH-1219,2028-08-06,1434.58,329,25
+128,Coartem,Artemether ,20/120 mg,tablet,Antibiotic,Macter 80,BTCH-7186,2028-08-07,821.13,4,80
+129,Lisopril,Lisinopril ,10 mg,tablet,NSAID,Hilton 75,BTCH-1199,2028-08-08,902.03,439,75
+130,Glucophage,Metformin ,500 mg,tablet,NSAID,Bayer 59,BTCH-2627,2028-08-09,1873.45,14,59
+131,Zestril,Lisinopril ,10 mg,tablet,Antimalarial,GSK 72,BTCH-3771,2028-08-10,1513.1,289,72
+132,Glucophage,Metformin ,500 mg,tablet,Antimalarial,Martin Dow 83,BTCH-3947,2028-08-11,1156.19,86,83
+133,Amoxil,Amoxicillin ,500 mg,capsule,Antihypertensive,Zafa 6,BTCH-6296,2028-08-12,695.28,444,6
+134,Zithromax,Azithromycin ,500 mg,tablet,Antibiotic,Macter 34,BTCH-3845,2028-08-13,290.95,20,34
+135,Brufen,Ibuprofen ,400 mg,tablet,Antidiabetic,Amson 39,BTCH-4795,2028-08-14,511.66,173,39
+136,Losec,Omeprazole ,20 mg,capsule,NSAID,Platinum 5,BTCH-3626,2028-08-15,1984.22,389,5
+137,Amoxil,Amoxicillin ,500 mg,capsule,Antacid,Zafa 73,BTCH-1878,2028-08-16,628.02,340,73
+138,Disprol,Paracetamol ,500 mg,tablet,Antihypertensive,Zafa 73,BTCH-1428,2028-08-17,957.69,387,73
+139,Amoxil,Amoxicillin ,500 mg,capsule,Antimalarial,Sanofi 70,BTCH-7557,2028-08-18,1398.04,217,70
+140,Losec,Omeprazole ,20 mg,capsule,Antihypertensive,Hilton 81,BTCH-2600,2028-08-19,1446.16,417,81
+141,Cipro,Ciprofloxacin ,500 mg,tablet,Antimalarial,GSK 25,BTCH-6060,2028-08-20,193.59,318,25
+142,Amoxil,Amoxicillin ,500 mg,capsule,Analgesic,Bayer 68,BTCH-4892,2028-08-21,1791.28,334,68
+143,Cipro,Ciprofloxacin ,500 mg,tablet,Antacid,Sami 1,BTCH-6898,2028-08-22,1078.39,422,1
+144,Atorva,Atorvastatin ,20 mg,tablet,Antimalarial,Highnoon 52,BTCH-5044,2028-08-23,1431.28,286,52
+145,Glucophage,Metformin ,500 mg,tablet,Antacid,Amson 66,BTCH-9033,2028-08-24,1210.31,430,66
+146,Glucophage,Metformin ,500 mg,tablet,Antidiabetic,Macter 34,BTCH-6744,2028-08-25,266.72,67,34
+147,Lipitor,Atorvastatin ,20 mg,tablet,Analgesic,Ferozsons 87,BTCH-5672,2028-08-26,1885.12,396,87
+148,Zestril,Lisinopril ,10 mg,tablet,Analgesic,Herbion 17,BTCH-9895,2028-08-27,1390.95,419,17
+149,Brufen,Ibuprofen ,400 mg,tablet,Antacid,Ferozsons 31,BTCH-8331,2028-08-28,1358.25,399,31
+150,Losec,Omeprazole ,20 mg,capsule,Antimalarial,Herbion 8,BTCH-6774,2028-08-29,679.46,215,8
+151,Zafamether,Artemether ,40 mg/ml,injection,Antidiabetic,Pfizer 71,BTCH-1985,2028-08-30,1484.05,84,71
+152,Panadol,Paracetamol ,500 mg,tablet,Analgesic,Hilton 36,BTCH-8350,2028-08-31,1851.74,272,36
+153,Glucophage,Metformin ,500 mg,tablet,Antibiotic,Zafa 23,BTCH-3719,2028-09-01,917.72,194,23
+154,Losec,Omeprazole ,20 mg,capsule,Antacid,Zafa 23,BTCH-7872,2028-09-02,835.64,47,23
+155,Lipitor,Atorvastatin ,20 mg,tablet,Antimalarial,GSK 9,BTCH-1943,2028-09-03,1783.35,310,9
+156,Cipro,Ciprofloxacin ,500 mg,tablet,Analgesic,Herbion 85,BTCH-7168,2028-09-04,86.44,457,85
+157,Disprol,Paracetamol ,500 mg,tablet,Analgesic,GSK 9,BTCH-2503,2028-09-05,398.76,332,9
+158,Zafamether,Artemether ,40 mg/ml,injection,Antacid,Sami 58,BTCH-6185,2028-09-06,1186.96,342,58
+159,Coartem,Artemether ,20/120 mg,tablet,Antibiotic,CCL 69,BTCH-1313,2028-09-07,809.96,26,69
+160,Glucophage,Metformin ,500 mg,tablet,NSAID,Zafa 22,BTCH-1838,2028-09-08,440.47,84,22
+161,Amoxil,Amoxicillin ,500 mg,capsule,Analgesic,Ferozsons 64,BTCH-8532,2028-09-09,290.62,102,64
+162,Brufen,Ibuprofen ,400 mg,tablet,Antidiabetic,Ferozsons 31,BTCH-5733,2028-09-10,826.14,371,31
+163,Zafamether,Artemether ,40 mg/ml,injection,NSAID,Martin Dow 33,BTCH-9291,2028-09-11,279.5,25,33
+164,Amoxil,Amoxicillin ,500 mg,capsule,Antibiotic,Sami 27,BTCH-8467,2028-09-12,1128.59,115,27
+165,Amoxil,Amoxicillin ,500 mg,capsule,Analgesic,Hilton 75,BTCH-9239,2028-09-13,1596.38,280,75
+166,Zithromax,Azithromycin ,500 mg,tablet,Antihypertensive,Platinum 49,BTCH-5610,2028-09-14,1367.74,179,49
+167,Losec,Omeprazole ,20 mg,capsule,Antibiotic,CCL 14,BTCH-5242,2028-09-15,1571.68,480,14
+168,Cipro,Ciprofloxacin ,500 mg,tablet,Antimalarial,Platinum 78,BTCH-5333,2028-09-16,1511.29,370,78
+169,Brufen,Ibuprofen ,400 mg,tablet,Antibiotic,Sami 11,BTCH-7905,2028-09-17,839.27,143,11
+170,Amoxil,Amoxicillin ,500 mg,capsule,Antihypertensive,Hilton 81,BTCH-7347,2028-09-18,795.83,450,81
+171,Brufen,Ibuprofen ,400 mg,tablet,Antacid,Sanofi 47,BTCH-5732,2028-09-19,820.37,408,47
+172,Atorva,Atorvastatin ,20 mg,tablet,NSAID,Sami 43,BTCH-1397,2028-09-20,1100.59,63,43
+173,Zithromax,Azithromycin ,500 mg,tablet,Antimalarial,Zafa 73,BTCH-1870,2028-09-21,1737.03,30,73
+174,Cipro,Ciprofloxacin ,500 mg,tablet,Analgesic,Bayer 37,BTCH-6548,2028-09-22,1417.49,81,37
+175,Zithromax,Azithromycin ,500 mg,tablet,Antihypertensive,Sami 11,BTCH-2214,2028-09-23,1438.16,113,11
+176,Coartem,Artemether ,20/120 mg,tablet,Analgesic,Hilton 81,BTCH-5552,2028-09-24,1087.43,496,81
+177,Atorva,Atorvastatin ,20 mg,tablet,Antihypertensive,Highnoon 4,BTCH-9432,2028-09-25,1824.74,124,4
+178,Amoxil,Amoxicillin ,500 mg,capsule,Antidiabetic,Bosch 82,BTCH-4805,2028-09-26,1596.46,140,82
+179,Glucophage,Metformin ,500 mg,tablet,NSAID,CCL 53,BTCH-4195,2028-09-27,1338.77,246,53
+180,Zithromax,Azithromycin ,500 mg,tablet,Antidiabetic,Zafa 30,BTCH-4976,2028-09-28,1323.34,61,30
+181,Lisopril,Lisinopril ,10 mg,tablet,Antacid,Highnoon 4,BTCH-7273,2028-09-29,669.3,155,4
+182,Amoxil,Amoxicillin ,500 mg,capsule,Analgesic,CCL 40,BTCH-5184,2028-09-30,57.06,207,40
+183,Zestril,Lisinopril ,10 mg,tablet,Antidiabetic,GSK 25,BTCH-5332,2028-10-01,1648.79,426,25
+184,Cipro,Ciprofloxacin ,500 mg,tablet,Antihypertensive,Sanofi 70,BTCH-2967,2028-10-02,963.43,99,70
+185,Brufen,Ibuprofen 185,400 mg,tablet,Antihypertensive,CCL 40,BTCH-7212,2028-10-03,706.08,116,40
+186,Atorva,Atorvastatin ,20 mg,tablet,Antimalarial,Getz Pharma 3,BTCH-5180,2028-10-04,1690.89,246,3
+187,Atorva,Atorvastatin ,20 mg,tablet,NSAID,Bayer 37,BTCH-7459,2028-10-05,1473.73,196,37
+188,Amoxil,Amoxicillin ,500 mg,capsule,Antacid,Zafa 23,BTCH-2381,2028-10-06,1904.49,448,23
+189,Zithromax,Azithromycin ,500 mg,tablet,Antimalarial,Sami 58,BTCH-4137,2028-10-07,1994.88,201,58
+190,Lisopril,Lisinopril ,10 mg,tablet,Antacid,Efroze 29,BTCH-3940,2028-10-08,645.04,143,29
+191,Brufen,Ibuprofen ,400 mg,tablet,Antimalarial,Bayer 44,BTCH-6165,2028-10-09,1787.91,19,44
+192,Brufen,Ibuprofen ,400 mg,tablet,Antimalarial,GSK 25,BTCH-5589,2028-10-10,1983.77,222,25
+193,Losec,Omeprazole ,20 mg,capsule,Antihypertensive,Zafa 73,BTCH-9159,2028-10-11,1820.75,182,73
+194,Zafamether,Artemether ,40 mg/ml,injection,NSAID,Zafa 23,BTCH-5538,2028-10-12,359.2,330,23
+195,Glucophage,Metformin ,500 mg,tablet,NSAID,Sami 27,BTCH-2471,2028-10-13,502.81,232,27
+196,Zithromax,Azithromycin ,500 mg,tablet,Antibiotic,Herbion 2,BTCH-9578,2028-10-14,1348.96,114,2
+197,Panadol,Paracetamol ,500 mg,tablet,Antidiabetic,Bosch 38,BTCH-5425,2028-10-15,1286.84,369,38
+198,Losec,Omeprazole ,20 mg,capsule,Antidiabetic,Ferozsons 31,BTCH-7171,2028-10-16,1800.14,376,31
+199,Losec,Omeprazole ,20 mg,capsule,Antidiabetic,Sanofi 88,BTCH-8777,2028-10-17,1097.47,91,88
+200,Losec,Omeprazole ,20 mg,capsule,Antibiotic,Sami 11,BTCH-8619,2028-10-18,627.39,494,11
+201,Cipro,Ciprofloxacin ,500 mg,tablet,Antibiotic,GSK 65,BTCH-6405,2028-10-19,1793.93,135,65
+202,Brufen,Ibuprofen ,400 mg,tablet,Antimalarial,Platinum 78,BTCH-8817,2028-10-20,1194.82,108,78
+203,Glucophage,Metformin ,500 mg,tablet,Antacid,Hilton 7,BTCH-7440,2028-10-21,930.07,278,7
+204,Brufen,Ibuprofen ,400 mg,tablet,Analgesic,Sanofi 70,BTCH-2190,2028-10-22,898.79,436,70
+205,Glucophage,Metformin ,500 mg,tablet,Antacid,CCL 40,BTCH-2689,2028-10-23,1557.06,253,40
+206,Atorva,Atorvastatin ,20 mg,tablet,NSAID,Hilton 75,BTCH-5263,2028-10-24,1263.62,477,75
+207,Losec,Omeprazole ,20 mg,capsule,NSAID,CCL 60,BTCH-2169,2028-10-25,404.87,301,60
+208,Amoxil,Amoxicillin ,500 mg,capsule,Antacid,Abbott 76,BTCH-2055,2028-10-26,429.51,375,76
+209,Brufen,Ibuprofen ,400 mg,tablet,Antihypertensive,Zafa 30,BTCH-4248,2028-10-27,1651.64,477,30
+210,Brufen,Ibuprofen ,400 mg,tablet,Antimalarial,Hilton 7,BTCH-4275,2028-10-28,1371.42,214,7
+211,Zithromax,Azithromycin ,500 mg,tablet,Analgesic,Hilton 7,BTCH-5380,2028-10-29,742.22,10,7
+212,Glucophage,Metformin ,500 mg,tablet,Antacid,Zafa 23,BTCH-4820,2028-10-30,1611.89,47,23
+213,Losec,Omeprazole ,20 mg,capsule,Antidiabetic,GSK 62,BTCH-8294,2028-10-31,1911.5,440,62
+214,Zithromax,Azithromycin ,500 mg,tablet,NSAID,CCL 12,BTCH-9247,2028-11-01,552.52,418,12
+215,Lipitor,Atorvastatin ,20 mg,tablet,Analgesic,Zafa 30,BTCH-6947,2028-11-02,1831.21,391,30
+216,Lipitor,Atorvastatin ,20 mg,tablet,Antihypertensive,Getz Pharma 3,BTCH-2735,2028-11-03,1924.52,56,3
+217,Brufen,Ibuprofen ,400 mg,tablet,Antacid,Bosch 82,BTCH-9369,2028-11-04,1263.27,408,82
+218,Panadol,Paracetamol ,500 mg,tablet,Antibiotic,Zafa 61,BTCH-2451,2028-11-05,286.09,415,61
+219,Glucophage,Metformin ,500 mg,tablet,Antacid,Herbion 17,BTCH-4275,2028-11-06,461.75,380,17
+220,Glucophage,Metformin ,500 mg,tablet,Antimalarial,CCL 12,BTCH-4989,2028-11-07,101.21,441,12
+221,Zithromax,Azithromycin ,500 mg,tablet,Antacid,Bayer 44,BTCH-4021,2028-11-08,1486.59,43,44
+222,Glucophage,Metformin ,500 mg,tablet,Antihypertensive,Sami 1,BTCH-2381,2028-11-09,937.99,289,1
+223,Losec,Omeprazole ,20 mg,capsule,Antidiabetic,CCL 60,BTCH-5589,2028-11-10,1698.13,185,60
+224,Zafamether,Artemether ,40 mg/ml,injection,Antibiotic,Bayer 68,BTCH-1973,2028-11-11,243.22,369,68
+225,Zithromax,Azithromycin ,500 mg,tablet,Antacid,Bosch 82,BTCH-3740,2028-11-12,767.4,169,82
+226,Zithromax,Azithromycin ,500 mg,tablet,Antacid,GSK 62,BTCH-6450,2028-11-13,140.74,146,62
+227,Atorva,Atorvastatin ,20 mg,tablet,Antihypertensive,CCL 40,BTCH-1966,2028-11-14,1475.95,321,40
+228,Glucophage,Metformin ,500 mg,tablet,Antacid,Ferozsons 90,BTCH-9561,2028-11-15,52.16,353,90
+229,Coartem,Artemether ,20/120 mg,tablet,Antacid,Zafa 15,BTCH-4380,2028-11-16,981.66,376,15
+230,Zithromax,Azithromycin ,500 mg,tablet,Antihypertensive,Zafa 30,BTCH-2035,2028-11-17,709.71,199,30
+231,Atorva,Atorvastatin ,20 mg,tablet,Antacid,Getz Pharma 86,BTCH-1468,2028-11-18,933.63,168,86
+232,Glucophage,Metformin ,500 mg,tablet,Analgesic,GSK 62,BTCH-6354,2028-11-19,1894.18,424,62
+233,Lipitor,Atorvastatin ,20 mg,tablet,Antacid,CCL 12,BTCH-9824,2028-11-20,1521.33,333,12
+234,Amoxil,Amoxicillin ,500 mg,capsule,Antacid,Platinum 21,BTCH-4951,2028-11-21,586.34,352,21
+235,Glucophage,Metformin ,500 mg,tablet,Antacid,CCL 40,BTCH-2267,2028-11-22,1399.34,349,40
+236,Zafamether,Artemether ,40 mg/ml,injection,Antidiabetic,Efroze 29,BTCH-4159,2028-11-23,702.49,72,29
+237,Glucophage,Metformin ,500 mg,tablet,Antidiabetic,CCL 14,BTCH-5042,2028-11-24,421.33,221,14
+238,Glucophage,Metformin ,500 mg,tablet,Antibiotic,Highnoon 54,BTCH-1115,2028-11-25,1075.19,381,54
+239,Zafamether,Artemether ,40 mg/ml,injection,Analgesic,GSK 62,BTCH-2308,2028-11-26,181.02,77,62
+240,Brufen,Ibuprofen ,400 mg,tablet,Antihypertensive,Sanofi 70,BTCH-1609,2028-11-27,1772.22,247,70
+241,Lisopril,Lisinopril ,10 mg,tablet,Analgesic,Bosch 24,BTCH-5094,2028-11-28,965.85,335,24
+242,Brufen,Ibuprofen ,400 mg,tablet,Antihypertensive,Zafa 55,BTCH-2328,2028-11-29,822.33,111,55
+243,Lisopril,Lisinopril ,10 mg,tablet,Antidiabetic,Sanofi 88,BTCH-1387,2028-11-30,1118.02,478,88
+244,Zithromax,Azithromycin ,500 mg,tablet,Antihypertensive,Amson 66,BTCH-3503,2028-12-01,1227.78,468,66
+245,Zithromax,Azithromycin ,500 mg,tablet,Antacid,CCL 40,BTCH-5509,2028-12-02,1589.38,80,40
+246,Glucophage,Metformin ,500 mg,tablet,Antacid,GSK 62,BTCH-9220,2028-12-03,421,414,62
+247,Losec,Omeprazole ,20 mg,capsule,Analgesic,Platinum 49,BTCH-2776,2028-12-04,102.75,216,49
+248,Lipitor,Atorvastatin ,20 mg,tablet,Antihypertensive,Hilton 75,BTCH-9072,2028-12-05,1270.93,201,75
+249,Cipro,Ciprofloxacin ,500 mg,tablet,Antidiabetic,Hilton 75,BTCH-2187,2028-12-06,617.81,83,75
+250,Disprol,Paracetamol ,500 mg,tablet,Antidiabetic,CCL 60,BTCH-3939,2028-12-07,1768.21,407,60
+251,Zithromax,Azithromycin ,500 mg,tablet,Analgesic,Bosch 24,BTCH-9890,2028-12-08,1389.04,116,24
+252,Atorva,Atorvastatin ,20 mg,tablet,Antidiabetic,Highnoon 4,BTCH-6455,2028-12-09,785.18,198,4
+253,Disprol,Paracetamol ,500 mg,tablet,Antihypertensive,Searle 20,BTCH-3976,2028-12-10,1246.52,464,20
+254,Amoxil,Amoxicillin ,500 mg,capsule,NSAID,Sami 42,BTCH-8312,2028-12-11,1756.73,338,42
+255,Glucophage,Metformin ,500 mg,tablet,Analgesic,Herbion 8,BTCH-8768,2028-12-12,812.63,320,8
+256,Cipro,Ciprofloxacin ,500 mg,tablet,Antacid,Bayer 68,BTCH-3747,2028-12-13,1751.68,177,68
+257,Zafamether,Artemether ,40 mg/ml,injection,NSAID,Amson 66,BTCH-2462,2028-12-14,1971.4,292,66
+258,Glucophage,Metformin ,500 mg,tablet,Antihypertensive,Platinum 49,BTCH-7730,2028-12-15,1904.85,33,49
+259,Brufen,Ibuprofen ,400 mg,tablet,Antimalarial,Martin Dow 83,BTCH-5664,2028-12-16,1468.25,55,83
+260,Coartem,Artemether ,20/120 mg,tablet,NSAID,CCL 14,BTCH-9102,2028-12-17,1047.35,432,14
+261,Losec,Omeprazole ,20 mg,capsule,Antibiotic,Ferozsons 64,BTCH-8344,2028-12-18,137.94,292,64
+262,Zithromax,Azithromycin ,500 mg,tablet,Antibiotic,Hilton 75,BTCH-7701,2028-12-19,492.47,385,75
+263,Losec,Omeprazole ,20 mg,capsule,Antacid,Ferozsons 31,BTCH-4188,2028-12-20,1078.13,351,31
+264,Zestril,Lisinopril ,10 mg,tablet,Analgesic,Pfizer 41,BTCH-8737,2028-12-21,1677.96,311,41
+265,Losec,Omeprazole ,20 mg,capsule,Antihypertensive,Sanofi 57,BTCH-4015,2028-12-22,347.02,297,57
+266,Cipro,Ciprofloxacin ,500 mg,tablet,Antimalarial,Getz Pharma 3,BTCH-7598,2028-12-23,1110.63,105,3
+267,Zestril,Lisinopril ,10 mg,tablet,Antibiotic,Hilton 77,BTCH-4048,2028-12-24,1853.54,290,77
+268,Amoxil,Amoxicillin ,500 mg,capsule,Antibiotic,Sami 43,BTCH-1831,2028-12-25,93.26,474,43
+269,Zafamether,Artemether ,40 mg/ml,injection,NSAID,GSK 65,BTCH-6016,2028-12-26,426.12,463,65
+270,Zithromax,Azithromycin ,500 mg,tablet,Antidiabetic,Pfizer 51,BTCH-8136,2028-12-27,797.36,116,51
+271,Panadol,Paracetamol ,500 mg,tablet,Antimalarial,Bosch 24,BTCH-9552,2028-12-28,1285.06,284,24
+272,Disprol,Paracetamol ,500 mg,tablet,Analgesic,Zafa 23,BTCH-8289,2028-12-29,1271.92,147,23
+273,Cipro,Ciprofloxacin ,500 mg,tablet,Antihypertensive,Sami 42,BTCH-1517,2028-12-30,1662.51,331,42
+274,Coartem,Artemether ,20/120 mg,tablet,Antihypertensive,Amson 32,BTCH-6792,2028-12-31,506.42,177,32
+275,Atorva,Atorvastatin ,20 mg,tablet,Analgesic,CCL 40,BTCH-5835,2029-01-01,157.79,354,40
+276,Lisopril,Lisinopril ,10 mg,tablet,Analgesic,Hilton 81,BTCH-8428,2029-01-02,643.42,430,81
+277,Amoxil,Amoxicillin ,500 mg,capsule,Antimalarial,Sami 1,BTCH-7620,2029-01-03,120.28,14,1
+278,Lipitor,Atorvastatin ,20 mg,tablet,NSAID,Platinum 49,BTCH-2897,2029-01-04,1024.12,84,49
+279,Amoxil,Amoxicillin ,500 mg,capsule,Antihypertensive,Herbion 8,BTCH-6037,2029-01-05,261.1,333,8
+280,Atorva,Atorvastatin ,20 mg,tablet,Antibiotic,Getz Pharma 74,BTCH-3347,2029-01-06,708.02,25,74
+281,Brufen,Ibuprofen ,400 mg,tablet,Antihypertensive,Macter 80,BTCH-1629,2029-01-07,1823.95,283,80
+282,Brufen,Ibuprofen ,400 mg,tablet,Analgesic,GSK 28,BTCH-9781,2029-01-08,269.91,238,28
+283,Lisopril,Lisinopril ,10 mg,tablet,Analgesic,Herbion 85,BTCH-8493,2029-01-09,1073.19,326,85
+284,Coartem,Artemether ,20/120 mg,tablet,Antihypertensive,GSK 65,BTCH-3382,2029-01-10,1509.29,334,65
+285,Cipro,Ciprofloxacin ,500 mg,tablet,NSAID,Herbion 85,BTCH-3481,2029-01-11,485.03,468,85
+286,Disprol,Paracetamol ,500 mg,tablet,Antimalarial,Amson 32,BTCH-7143,2029-01-12,1831.9,152,32
+287,Brufen,Ibuprofen ,400 mg,tablet,Antibiotic,Sanofi 57,BTCH-1604,2029-01-13,428.77,199,57
+288,Coartem,Artemether ,20/120 mg,tablet,Antidiabetic,Zafa 73,BTCH-4504,2029-01-14,521.44,36,73
+289,Zithromax,Azithromycin ,500 mg,tablet,NSAID,Martin Dow 33,BTCH-9586,2029-01-15,1631.69,409,33
+290,Glucophage,Metformin ,500 mg,tablet,Antihypertensive,Platinum 21,BTCH-3776,2029-01-16,1304.06,381,21
+291,Lipitor,Atorvastatin ,20 mg,tablet,Antibiotic,Herbion 17,BTCH-4383,2029-01-17,1819.26,69,17
+292,Cipro,Ciprofloxacin ,500 mg,tablet,Antimalarial,CCL 69,BTCH-1621,2029-01-18,1551.49,225,69
+293,Cipro,Ciprofloxacin ,500 mg,tablet,Antimalarial,Pfizer 51,BTCH-9365,2029-01-19,66.08,48,51
+294,Lipitor,Atorvastatin ,20 mg,tablet,NSAID,Pfizer 41,BTCH-4395,2029-01-20,1808.61,132,41
+295,Losec,Omeprazole ,20 mg,capsule,Antimalarial,Amson 66,BTCH-4742,2029-01-21,349.86,44,66
+296,Lisopril,Lisinopril ,10 mg,tablet,Antibiotic,Pfizer 41,BTCH-6514,2029-01-22,1347.42,13,41
+297,Atorva,Atorvastatin ,20 mg,tablet,Antibiotic,CCL 60,BTCH-1817,2029-01-23,321.29,99,60
+298,Cipro,Ciprofloxacin ,500 mg,tablet,Antidiabetic,Hilton 26,BTCH-4758,2029-01-24,1147.78,87,26
+299,Zestril,Lisinopril ,10 mg,tablet,Antacid,Martin Dow 67,BTCH-2837,2029-01-25,1359.2,155,67
+300,Zafamether,Artemether ,40 mg/ml,injection,Antihypertensive,Platinum 5,BTCH-6253,2029-01-26,1659.13,499,5
+301,Losec,Omeprazole ,20 mg,capsule,NSAID,Amson 66,BTCH-2079,2029-01-27,232.66,5,66
+302,Cipro,Ciprofloxacin ,500 mg,tablet,Antidiabetic,Hilton 77,BTCH-8474,2029-01-28,100.42,463,77
+303,Coartem,Artemether ,20/120 mg,tablet,NSAID,Pfizer 51,BTCH-6572,2029-01-29,1384.3,486,51
+304,Glucophage,Metformin ,500 mg,tablet,Antidiabetic,GSK 62,BTCH-4456,2029-01-30,1809.62,92,62
+305,Zithromax,Azithromycin ,500 mg,tablet,Antihypertensive,Zafa 50,BTCH-5201,2029-01-31,1996.27,226,50
+306,Zithromax,Azithromycin ,500 mg,tablet,Antibiotic,Herbion 2,BTCH-6315,2029-02-01,418.7,436,2
+307,Zafamether,Artemether ,40 mg/ml,injection,Antidiabetic,Ferozsons 87,BTCH-3912,2029-02-02,223.02,219,87
+308,Losec,Omeprazole ,20 mg,capsule,Antihypertensive,Bayer 45,BTCH-8975,2029-02-03,1701.34,6,45
+309,Zithromax,Azithromycin ,500 mg,tablet,Analgesic,Zafa 30,BTCH-6511,2029-02-04,1706.43,425,30
+310,Amoxil,Amoxicillin ,500 mg,capsule,Analgesic,Efroze 29,BTCH-7180,2029-02-05,1570.8,71,29
+311,Zithromax,Azithromycin ,500 mg,tablet,Analgesic,Highnoon 52,BTCH-1184,2029-02-06,1834.75,249,52
+312,Losec,Omeprazole ,20 mg,capsule,Antimalarial,GSK 9,BTCH-7845,2029-02-07,86.71,445,9
+313,Coartem,Artemether ,20/120 mg,tablet,Antimalarial,Ferozsons 64,BTCH-9563,2029-02-08,1594.5,273,64
+314,Coartem,Artemether ,20/120 mg,tablet,Antacid,Herbion 16,BTCH-7066,2029-02-09,1413.25,406,16
+315,Cipro,Ciprofloxacin ,500 mg,tablet,Antidiabetic,CCL 60,BTCH-7046,2029-02-10,465.84,211,60
+316,Lisopril,Lisinopril ,10 mg,tablet,Antihypertensive,Highnoon 54,BTCH-4129,2029-02-11,312.61,155,54
+317,Amoxil,Amoxicillin ,500 mg,capsule,Antihypertensive,Getz Pharma 74,BTCH-9442,2029-02-12,1863.6,292,74
+318,Zafamether,Artemether ,40 mg/ml,injection,Antacid,Sanofi 47,BTCH-7512,2029-02-13,1862.02,52,47
+319,Glucophage,Metformin ,500 mg,tablet,Antihypertensive,Herbion 16,BTCH-5481,2029-02-14,776.77,444,16
+320,Cipro,Ciprofloxacin ,500 mg,tablet,NSAID,Zafa 6,BTCH-4139,2029-02-15,899.26,215,6
+321,Coartem,Artemether ,20/120 mg,tablet,Antimalarial,Ferozsons 31,BTCH-7858,2029-02-16,1370.42,327,31
+322,Brufen,Ibuprofen ,400 mg,tablet,Antimalarial,CCL 53,BTCH-8441,2029-02-17,1234.96,478,53
+323,Glucophage,Metformin ,500 mg,tablet,Analgesic,Amson 32,BTCH-1843,2029-02-18,424.04,97,32
+324,Glucophage,Metformin ,500 mg,tablet,Antacid,Abbott 76,BTCH-3426,2029-02-19,1236.56,150,76
+325,Zafamether,Artemether ,40 mg/ml,injection,Analgesic,Zafa 22,BTCH-9085,2029-02-20,1503.41,33,22
+326,Zafamether,Artemether ,40 mg/ml,injection,Antibiotic,Hilton 75,BTCH-9679,2029-02-21,1094.55,290,75
+327,Lipitor,Atorvastatin ,20 mg,tablet,NSAID,Zafa 30,BTCH-3837,2029-02-22,747.92,420,30
+328,Cipro,Ciprofloxacin ,500 mg,tablet,Analgesic,Macter 80,BTCH-9179,2029-02-23,1182.85,229,80
+329,Cipro,Ciprofloxacin ,500 mg,tablet,NSAID,CCL 40,BTCH-8459,2029-02-24,298.59,81,40
+330,Amoxil,Amoxicillin ,500 mg,capsule,Analgesic,Hilton 7,BTCH-7594,2029-02-25,1727.94,398,7
+331,Zithromax,Azithromycin ,500 mg,tablet,Antacid,Pfizer 71,BTCH-1499,2029-02-26,262.69,488,71
+332,Disprol,Paracetamol ,500 mg,tablet,Antimalarial,Bosch 18,BTCH-5848,2029-02-27,581.83,365,18
+333,Amoxil,Amoxicillin ,500 mg,capsule,Antacid,Ferozsons 79,BTCH-2817,2029-02-28,1231.28,91,79
+334,Panadol,Paracetamol ,500 mg,tablet,Analgesic,Herbion 63,BTCH-8511,2029-03-01,424.93,235,63
+335,Zafamether,Artemether ,40 mg/ml,injection,Antibiotic,Efroze 29,BTCH-3782,2029-03-02,1401.85,50,29
+336,Zestril,Lisinopril ,10 mg,tablet,Antibiotic,Platinum 21,BTCH-6388,2029-03-03,1651.61,487,21
+337,Coartem,Artemether ,20/120 mg,tablet,Antibiotic,Hilton 36,BTCH-3710,2029-03-04,52.83,26,36
+338,Atorva,Atorvastatin ,20 mg,tablet,Analgesic,Searle 20,BTCH-4744,2029-03-05,1307.84,107,20
+339,Glucophage,Metformin ,500 mg,tablet,Antacid,Sami 13,BTCH-3668,2029-03-06,397.85,252,13
+340,Atorva,Atorvastatin ,20 mg,tablet,Antidiabetic,Bayer 44,BTCH-1970,2029-03-07,819.98,202,44
+341,Zestril,Lisinopril ,10 mg,tablet,Antacid,Efroze 29,BTCH-4938,2029-03-08,1338.29,242,29
+342,Lisopril,Lisinopril ,10 mg,tablet,Antibiotic,Macter 80,BTCH-7042,2029-03-09,1071.45,465,80
+343,Cipro,Ciprofloxacin ,500 mg,tablet,Antimalarial,Highnoon 52,BTCH-9593,2029-03-10,1241.08,262,52
+344,Amoxil,Amoxicillin ,500 mg,capsule,Antihypertensive,Sami 43,BTCH-4506,2029-03-11,1350.16,66,43
+345,Zithromax,Azithromycin ,500 mg,tablet,Antidiabetic,Highnoon 4,BTCH-4044,2029-03-12,347.87,446,4
+346,Cipro,Ciprofloxacin ,500 mg,tablet,Antihypertensive,Sami 13,BTCH-2042,2029-03-13,1732.72,283,13
+347,Coartem,Artemether ,20/120 mg,tablet,Antihypertensive,Sami 42,BTCH-7049,2029-03-14,1983.25,399,42
+348,Lisopril,Lisinopril ,10 mg,tablet,NSAID,GSK 25,BTCH-9794,2029-03-15,1379.8,28,25
+349,Glucophage,Metformin ,500 mg,tablet,Antihypertensive,Zafa 6,BTCH-8417,2029-03-16,106.28,176,6
+350,Glucophage,Metformin ,500 mg,tablet,NSAID,CCL 40,BTCH-5846,2029-03-17,1600.23,377,40
+351,Zithromax,Azithromycin ,500 mg,tablet,NSAID,Martin Dow 67,BTCH-2306,2029-03-18,914.01,396,67
+352,Panadol,Paracetamol ,500 mg,tablet,NSAID,Bosch 38,BTCH-8577,2029-03-19,1786.82,63,38
+353,Zestril,Lisinopril ,10 mg,tablet,Antihypertensive,Ferozsons 89,BTCH-2253,2029-03-20,1591.62,259,89
+354,Brufen,Ibuprofen ,400 mg,tablet,Antidiabetic,Amson 32,BTCH-3997,2029-03-21,1447.87,449,32
+355,Zafamether,Artemether ,40 mg/ml,injection,NSAID,CCL 56,BTCH-3408,2029-03-22,530.35,121,56
+356,Cipro,Ciprofloxacin ,500 mg,tablet,Analgesic,Hilton 75,BTCH-7107,2029-03-23,1822.25,407,75
+357,Glucophage,Metformin ,500 mg,tablet,Antidiabetic,Getz Pharma 74,BTCH-9541,2029-03-24,559.4,291,74
+358,Amoxil,Amoxicillin ,500 mg,capsule,Antacid,CCL 56,BTCH-7252,2029-03-25,858.13,100,56
+359,Cipro,Ciprofloxacin ,500 mg,tablet,NSAID,Ferozsons 84,BTCH-9297,2029-03-26,1652.76,137,84
+360,Glucophage,Metformin ,500 mg,tablet,NSAID,CCL 56,BTCH-8361,2029-03-27,1794.01,48,56
+361,Losec,Omeprazole ,20 mg,capsule,Analgesic,Platinum 35,BTCH-5643,2029-03-28,453.34,8,35
+362,Losec,Omeprazole ,20 mg,capsule,NSAID,CCL 48,BTCH-7621,2029-03-29,424.71,368,48
+363,Cipro,Ciprofloxacin ,500 mg,tablet,Antidiabetic,Martin Dow 83,BTCH-3069,2029-03-30,1944.22,169,83
+364,Atorva,Atorvastatin ,20 mg,tablet,NSAID,Pfizer 51,BTCH-7984,2029-03-31,961.73,85,51
+365,Lipitor,Atorvastatin ,20 mg,tablet,Antibiotic,Herbion 16,BTCH-5161,2029-04-01,1139.83,270,16
+366,Brufen,Ibuprofen ,400 mg,tablet,Antacid,Platinum 49,BTCH-9527,2029-04-02,1635.61,203,49
+367,Amoxil,Amoxicillin ,500 mg,capsule,Analgesic,Bayer 68,BTCH-6299,2029-04-03,1184.73,140,68
+368,Zafamether,Artemether ,40 mg/ml,injection,Antibiotic,Sami 1,BTCH-8422,2029-04-04,1189.41,380,1
+369,Brufen,Ibuprofen ,400 mg,tablet,Antihypertensive,Zafa 50,BTCH-2513,2029-04-05,1264.61,232,50
+370,Amoxil,Amoxicillin ,500 mg,capsule,Analgesic,Ferozsons 87,BTCH-8103,2029-04-06,329.43,291,87
+371,Losec,Omeprazole ,20 mg,capsule,NSAID,Herbion 16,BTCH-3408,2029-04-07,438.29,95,16
+372,Atorva,Atorvastatin ,20 mg,tablet,Antidiabetic,Highnoon 52,BTCH-1119,2029-04-08,688.58,272,52
+373,Glucophage,Metformin ,500 mg,tablet,Antihypertensive,Zafa 6,BTCH-8170,2029-04-09,636.4,337,6
+374,Disprol,Paracetamol ,500 mg,tablet,Antidiabetic,Efroze 29,BTCH-3912,2029-04-10,393.13,409,29
+375,Cipro,Ciprofloxacin ,500 mg,tablet,Antibiotic,Ferozsons 64,BTCH-6978,2029-04-11,1896.38,168,64
+376,Zithromax,Azithromycin ,500 mg,tablet,Antimalarial,Getz Pharma 74,BTCH-5741,2029-04-12,1146.18,284,74
+377,Glucophage,Metformin ,500 mg,tablet,Antimalarial,Herbion 8,BTCH-1290,2029-04-13,1298.56,484,8
+378,Zafamether,Artemether ,40 mg/ml,injection,Antacid,Amson 39,BTCH-3101,2029-04-14,940.43,31,39
+379,Coartem,Artemether ,20/120 mg,tablet,Antidiabetic,Sami 13,BTCH-2911,2029-04-15,472.08,433,13
+380,Panadol,Paracetamol ,500 mg,tablet,Antimalarial,Zafa 23,BTCH-4394,2029-04-16,1733.95,387,23
+381,Glucophage,Metformin ,500 mg,tablet,Antacid,Pfizer 51,BTCH-1040,2029-04-17,205.45,275,51
+382,Losec,Omeprazole ,20 mg,capsule,Antihypertensive,Herbion 85,BTCH-6347,2029-04-18,1454.87,201,85
+383,Glucophage,Metformin ,500 mg,tablet,Antihypertensive,Pfizer 41,BTCH-7576,2029-04-19,692.78,34,41
+384,Amoxil,Amoxicillin ,500 mg,capsule,NSAID,Ferozsons 89,BTCH-7342,2029-04-20,1708.4,294,89
+385,Atorva,Atorvastatin ,20 mg,tablet,Antidiabetic,Ferozsons 79,BTCH-8800,2029-04-21,1259.84,266,79
+386,Disprol,Paracetamol ,500 mg,tablet,NSAID,Bosch 38,BTCH-3463,2029-04-22,1278.48,228,38
+387,Cipro,Ciprofloxacin ,500 mg,tablet,Antacid,Macter 34,BTCH-9762,2029-04-23,1129.26,358,34
+388,Amoxil,Amoxicillin ,500 mg,capsule,Antibiotic,Hilton 7,BTCH-8253,2029-04-24,1198.53,342,7
+389,Disprol,Paracetamol ,500 mg,tablet,Antimalarial,Hilton 77,BTCH-6454,2029-04-25,1432.82,391,77
+390,Brufen,Ibuprofen ,400 mg,tablet,Analgesic,Sami 13,BTCH-5255,2029-04-26,1496.66,348,13
+391,Cipro,Ciprofloxacin ,500 mg,tablet,Antimalarial,Getz Pharma 3,BTCH-8379,2029-04-27,715.22,3,3
+392,Lisopril,Lisinopril ,10 mg,tablet,Antacid,Zafa 73,BTCH-9350,2029-04-28,997.57,472,73
+393,Amoxil,Amoxicillin ,500 mg,capsule,Antihypertensive,Platinum 78,BTCH-4520,2029-04-29,1717.56,243,78
+394,Brufen,Ibuprofen ,400 mg,tablet,Antimalarial,CCL 53,BTCH-6420,2029-04-30,980.14,400,53
+395,Lisopril,Lisinopril ,10 mg,tablet,Antimalarial,Martin Dow 67,BTCH-6458,2029-05-01,299.8,442,67
+396,Zithromax,Azithromycin ,500 mg,tablet,Antihypertensive,Sami 43,BTCH-1660,2029-05-02,169.03,471,43
+397,Losec,Omeprazole ,20 mg,capsule,Antimalarial,Pfizer 41,BTCH-5740,2029-05-03,1603.72,308,41
+398,Lipitor,Atorvastatin ,20 mg,tablet,Antibiotic,Hilton 36,BTCH-7450,2029-05-04,1085.29,241,36
+399,Losec,Omeprazole ,20 mg,capsule,NSAID,Zafa 15,BTCH-8866,2029-05-05,134.61,494,15
+400,Losec,Omeprazole ,20 mg,capsule,Antidiabetic,GSK 62,BTCH-9530,2029-05-06,1328.93,237,62
+401,Coartem,Artemether ,20/120 mg,tablet,Analgesic,Getz Pharma 74,BTCH-8853,2029-05-07,827.2,341,74
+402,Zafamether,Artemether ,40 mg/ml,injection,Analgesic,Herbion 16,BTCH-5802,2029-05-08,1591.69,494,16
+403,Zithromax,Azithromycin ,500 mg,tablet,Antibiotic,Amson 39,BTCH-4170,2029-05-09,488.74,277,39
+404,Brufen,Ibuprofen ,400 mg,tablet,Antimalarial,Bosch 24,BTCH-5653,2029-05-10,595.12,33,24
+405,Amoxil,Amoxicillin ,500 mg,capsule,Antibiotic,Hilton 36,BTCH-3716,2029-05-11,1515.62,85,36
+406,Panadol,Paracetamol ,500 mg,tablet,Antibiotic,Pfizer 71,BTCH-6138,2029-05-12,1356.63,299,71
+407,Losec,Omeprazole ,20 mg,capsule,Antibiotic,Highnoon 52,BTCH-9729,2029-05-13,1494.18,7,52
+408,Zestril,Lisinopril ,10 mg,tablet,Antidiabetic,Bayer 45,BTCH-3097,2029-05-14,309.54,446,45
+409,Amoxil,Amoxicillin ,500 mg,capsule,Analgesic,Platinum 5,BTCH-3653,2029-05-15,463.88,87,5
+410,Glucophage,Metformin ,500 mg,tablet,Antimalarial,Herbion 8,BTCH-4963,2029-05-16,1016.55,15,8
+411,Glucophage,Metformin ,500 mg,tablet,Analgesic,Sami 13,BTCH-9089,2029-05-17,460.12,162,13
+412,Zithromax,Azithromycin ,500 mg,tablet,Antacid,Zafa 50,BTCH-8048,2029-05-18,502.65,240,50
+413,Losec,Omeprazole ,20 mg,capsule,Antimalarial,Platinum 5,BTCH-7536,2029-05-19,532.94,401,5
+414,Atorva,Atorvastatin ,20 mg,tablet,Antacid,Getz Pharma 3,BTCH-7788,2029-05-20,649.48,315,3
+415,Panadol,Paracetamol ,500 mg,tablet,Antibiotic,Platinum 21,BTCH-5090,2029-05-21,252.24,26,21
+416,Zithromax,Azithromycin ,500 mg,tablet,Antihypertensive,Hilton 75,BTCH-5113,2029-05-22,573.28,104,75
+417,Zestril,Lisinopril ,10 mg,tablet,Antimalarial,Amson 39,BTCH-9379,2029-05-23,1446.65,439,39
+418,Panadol,Paracetamol ,500 mg,tablet,Antidiabetic,Highnoon 54,BTCH-2338,2029-05-24,1326.08,484,54
+419,Cipro,Ciprofloxacin ,500 mg,tablet,Analgesic,Zafa 23,BTCH-8886,2029-05-25,1717.79,88,23
+420,Cipro,Ciprofloxacin ,500 mg,tablet,Antibiotic,Zafa 23,BTCH-6004,2029-05-26,1113.53,215,23
+421,Zafamether,Artemether ,40 mg/ml,injection,Antihypertensive,Efroze 29,BTCH-1195,2029-05-27,803.55,322,29
+422,Amoxil,Amoxicillin ,500 mg,capsule,Antihypertensive,Ferozsons 31,BTCH-4522,2029-05-28,1165.81,53,31
+423,Panadol,Paracetamol ,500 mg,tablet,Antidiabetic,Searle 19,BTCH-7137,2029-05-29,1209.6,375,19
+424,Atorva,Atorvastatin ,20 mg,tablet,NSAID,Ferozsons 87,BTCH-7501,2029-05-30,184.74,3,87
+425,Lisopril,Lisinopril ,10 mg,tablet,Antidiabetic,Macter 34,BTCH-4844,2029-05-31,1792.37,274,34
+426,Lipitor,Atorvastatin ,20 mg,tablet,Antidiabetic,Bayer 59,BTCH-8243,2029-06-01,1045.03,276,59
+427,Lisopril,Lisinopril ,10 mg,tablet,Antibiotic,Hilton 7,BTCH-7380,2029-06-02,1708.28,106,7
+428,Zestril,Lisinopril ,10 mg,tablet,Antibiotic,Bosch 18,BTCH-6715,2029-06-03,1810.43,314,18
+429,Disprol,Paracetamol ,500 mg,tablet,Antimalarial,Highnoon 4,BTCH-7318,2029-06-04,209.83,444,4
+430,Amoxil,Amoxicillin ,500 mg,capsule,Antidiabetic,GSK 25,BTCH-6186,2029-06-05,350.19,255,25
+431,Losec,Omeprazole ,20 mg,capsule,NSAID,Zafa 73,BTCH-4495,2029-06-06,264.35,31,73
+432,Disprol,Paracetamol ,500 mg,tablet,Analgesic,Highnoon 4,BTCH-5795,2029-06-07,1420.21,293,4
+433,Lisopril,Lisinopril ,10 mg,tablet,Antihypertensive,Zafa 73,BTCH-4613,2029-06-08,1277.81,484,73
+434,Zafamether,Artemether ,40 mg/ml,injection,Antimalarial,Sanofi 47,BTCH-4079,2029-06-09,1873.13,94,47
+435,Lipitor,Atorvastatin ,20 mg,tablet,Analgesic,Amson 32,BTCH-2588,2029-06-10,831.83,316,32
+436,Losec,Omeprazole ,20 mg,capsule,Antacid,Efroze 29,BTCH-5326,2029-06-11,1680.14,239,29
+437,Lipitor,Atorvastatin ,20 mg,tablet,Analgesic,Sami 1,BTCH-9279,2029-06-12,1180.92,58,1
+438,Coartem,Artemether ,20/120 mg,tablet,NSAID,Amson 32,BTCH-2497,2029-06-13,349.89,24,32
+439,Lipitor,Atorvastatin ,20 mg,tablet,Analgesic,Amson 32,BTCH-3147,2029-06-14,174.14,345,32
+440,Zithromax,Azithromycin ,500 mg,tablet,Antacid,Zafa 23,BTCH-6304,2029-06-15,285.02,343,23
+441,Cipro,Ciprofloxacin ,500 mg,tablet,Antimalarial,Highnoon 4,BTCH-6338,2029-06-16,176.99,141,4
+442,Panadol,Paracetamol ,500 mg,tablet,Analgesic,Getz Pharma 86,BTCH-8377,2029-06-17,1190.34,176,86
+443,Glucophage,Metformin ,500 mg,tablet,Antidiabetic,Bosch 38,BTCH-9998,2029-06-18,1006.45,322,38
+444,Brufen,Ibuprofen ,400 mg,tablet,Antimalarial,GSK 65,BTCH-5329,2029-06-19,219.25,77,65
+445,Brufen,Ibuprofen ,400 mg,tablet,Antacid,Amson 32,BTCH-3509,2029-06-20,1155.27,66,32
+446,Brufen,Ibuprofen ,400 mg,tablet,Analgesic,Ferozsons 89,BTCH-9440,2029-06-21,1014.19,484,89
+447,Losec,Omeprazole ,20 mg,capsule,Analgesic,Bayer 37,BTCH-9372,2029-06-22,751.96,324,37
+448,Panadol,Paracetamol ,500 mg,tablet,Antacid,Highnoon 54,BTCH-9334,2029-06-23,351.26,209,54
+449,Brufen,Ibuprofen ,400 mg,tablet,NSAID,Platinum 21,BTCH-1438,2029-06-24,912.86,467,21
+450,Glucophage,Metformin ,500 mg,tablet,Analgesic,Getz Pharma 86,BTCH-3501,2029-06-25,1982.3,24,86
+451,Cipro,Ciprofloxacin ,500 mg,tablet,Antacid,Ferozsons 87,BTCH-1211,2029-06-26,396.28,326,87
+452,Glucophage,Metformin ,500 mg,tablet,Antidiabetic,Efroze 29,BTCH-4550,2029-06-27,1811.16,354,29
+453,Zithromax,Azithromycin ,500 mg,tablet,Antibiotic,Herbion 8,BTCH-1345,2029-06-28,736.01,449,8
+454,Panadol,Paracetamol ,500 mg,tablet,Antacid,Zafa 30,BTCH-8695,2029-06-29,1304.59,98,30
+455,Atorva,Atorvastatin ,20 mg,tablet,Analgesic,Martin Dow 67,BTCH-2450,2029-06-30,1278.32,131,67
+456,Atorva,Atorvastatin ,20 mg,tablet,Antidiabetic,Ferozsons 31,BTCH-9960,2029-07-01,289.99,68,31
+457,Losec,Omeprazole ,20 mg,capsule,Antihypertensive,Bayer 45,BTCH-5513,2029-07-02,1153.69,197,45
+458,Zestril,Lisinopril ,10 mg,tablet,Analgesic,Sami 27,BTCH-8399,2029-07-03,1806.26,408,27
+459,Zithromax,Azithromycin ,500 mg,tablet,NSAID,Zafa 6,BTCH-7804,2029-07-04,264.25,197,6
+460,Glucophage,Metformin ,500 mg,tablet,Antidiabetic,Martin Dow 67,BTCH-4844,2029-07-05,625.06,156,67
+461,Atorva,Atorvastatin ,20 mg,tablet,Antimalarial,Bayer 45,BTCH-2887,2029-07-06,1763.99,313,45
+462,Zestril,Lisinopril ,10 mg,tablet,Analgesic,CCL 40,BTCH-9293,2029-07-07,572.79,74,40
+463,Cipro,Ciprofloxacin ,500 mg,tablet,Analgesic,Sami 58,BTCH-1910,2029-07-08,1820.08,249,58
+464,Coartem,Artemether ,20/120 mg,tablet,Antimalarial,Bayer 45,BTCH-8294,2029-07-09,461.66,311,45
+465,Amoxil,Amoxicillin ,500 mg,capsule,Antacid,Platinum 5,BTCH-8742,2029-07-10,81.6,270,5
+466,Lisopril,Lisinopril ,10 mg,tablet,Antidiabetic,Platinum 78,BTCH-4990,2029-07-11,1602.63,274,78
+467,Atorva,Atorvastatin ,20 mg,tablet,Antidiabetic,CCL 60,BTCH-9636,2029-07-12,1269.26,99,60
+468,Coartem,Artemether ,20/120 mg,tablet,Antidiabetic,CCL 40,BTCH-2645,2029-07-13,233.39,304,40
+469,Amoxil,Amoxicillin ,500 mg,capsule,Analgesic,CCL 48,BTCH-6302,2029-07-14,1017.14,70,48
+470,Amoxil,Amoxicillin ,500 mg,capsule,NSAID,Ferozsons 31,BTCH-2692,2029-07-15,159.89,77,31
+471,Zithromax,Azithromycin ,500 mg,tablet,NSAID,Martin Dow 46,BTCH-9020,2029-07-16,1925.63,42,46
+472,Zestril,Lisinopril ,10 mg,tablet,Antimalarial,GSK 28,BTCH-9924,2029-07-17,227.92,377,28
+473,Brufen,Ibuprofen ,400 mg,tablet,Antacid,Efroze 29,BTCH-4610,2029-07-18,866.86,190,29
+474,Lipitor,Atorvastatin ,20 mg,tablet,NSAID,Herbion 2,BTCH-5332,2029-07-19,503.96,385,2
+475,Cipro,Ciprofloxacin ,500 mg,tablet,NSAID,Martin Dow 46,BTCH-2096,2029-07-20,1995.58,301,46
+476,Losec,Omeprazole ,20 mg,capsule,Antibiotic,Ferozsons 64,BTCH-8847,2029-07-21,1031.84,122,64
+477,Zestril,Lisinopril ,10 mg,tablet,Antihypertensive,Highnoon 54,BTCH-5623,2029-07-22,309.16,180,54
+478,Panadol,Paracetamol ,500 mg,tablet,Antihypertensive,Platinum 78,BTCH-9297,2029-07-23,516.07,239,78
+479,Zithromax,Azithromycin ,500 mg,tablet,Antacid,CCL 56,BTCH-5226,2029-07-24,1962.28,420,56
+480,Amoxil,Amoxicillin ,500 mg,capsule,Antacid,CCL 56,BTCH-4678,2029-07-25,623.44,169,56
+481,Brufen,Ibuprofen ,400 mg,tablet,Antacid,Bosch 18,BTCH-4699,2029-07-26,486.37,331,18
+482,Atorva,Atorvastatin ,20 mg,tablet,NSAID,Herbion 16,BTCH-9523,2029-07-27,409.15,412,16
+483,Zestril,Lisinopril ,10 mg,tablet,Antibiotic,Sami 11,BTCH-8930,2029-07-28,84.54,465,11
+484,Glucophage,Metformin ,500 mg,tablet,Antimalarial,Sami 11,BTCH-8472,2029-07-29,777.93,354,11
+485,Cipro,Ciprofloxacin ,500 mg,tablet,NSAID,Highnoon 52,BTCH-8072,2029-07-30,633.05,392,52
+486,Cipro,Ciprofloxacin ,500 mg,tablet,Antidiabetic,Platinum 49,BTCH-3339,2029-07-31,1973.35,423,49
+487,Lisopril,Lisinopril ,10 mg,tablet,Antidiabetic,Amson 32,BTCH-6052,2029-08-01,1507.63,188,32
+488,Cipro,Ciprofloxacin ,500 mg,tablet,Antibiotic,Hilton 36,BTCH-8932,2029-08-02,1375.56,443,36
+489,Amoxil,Amoxicillin ,500 mg,capsule,Analgesic,Martin Dow 83,BTCH-5506,2029-08-03,375.57,311,83
+490,Amoxil,Amoxicillin ,500 mg,capsule,Antidiabetic,Macter 34,BTCH-6448,2029-08-04,932.72,156,34
+491,Glucophage,Metformin ,500 mg,tablet,NSAID,Getz Pharma 3,BTCH-5842,2029-08-05,668.62,90,3
+492,Glucophage,Metformin ,500 mg,tablet,Antidiabetic,Platinum 35,BTCH-9697,2029-08-06,859.64,368,35
+493,Glucophage,Metformin ,500 mg,tablet,Analgesic,CCL 56,BTCH-4692,2029-08-07,1645.2,295,56
+494,Zithromax,Azithromycin ,500 mg,tablet,Antacid,Sanofi 57,BTCH-3301,2029-08-08,638.57,398,57
+495,Zestril,Lisinopril ,10 mg,tablet,Antihypertensive,CCL 69,BTCH-9447,2029-08-09,1913.9,170,69
+496,Amoxil,Amoxicillin ,500 mg,capsule,NSAID,Martin Dow 67,BTCH-4555,2029-08-10,1786.17,240,67
+497,Amoxil,Amoxicillin ,500 mg,capsule,Antimalarial,Sanofi 70,BTCH-5151,2029-08-11,520.22,280,70
+498,Brufen,Ibuprofen ,400 mg,tablet,Antimalarial,Zafa 73,BTCH-4455,2029-08-12,642.64,248,73
+499,Lisopril,Lisinopril ,10 mg,tablet,Antacid,Zafa 73,BTCH-2531,2029-08-13,745.17,235,73
+500,Zestril,Lisinopril ,10 mg,tablet,Analgesic,CCL 53,BTCH-9772,2029-08-14,1087.76,53,53

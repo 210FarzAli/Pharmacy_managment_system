@@ -1,0 +1,91 @@
+alert_id,medicine_id,alert_type,message,alert_date,status
+1,33,Expiry,Stock below threshold,2026-05-09,Active
+2,294,Low Stock,Action required,2026-05-03,Active
+3,302,Expiry,Medicine expiring soon,2026-05-08,Resolved
+4,89,Expiry,Action required,2026-05-11,Resolved
+5,346,Low Stock,Stock below threshold,2026-05-06,Resolved
+6,125,Expiry,Stock below threshold,2026-05-11,Resolved
+7,330,Low Stock,Medicine expiring soon,2026-05-13,Active
+8,4,Expiry,Action required,2026-05-04,Resolved
+9,223,Low Stock,Medicine expiring soon,2026-05-10,Active
+10,314,Low Stock,Stock below threshold,2026-05-04,Active
+11,60,Expiry,Stock below threshold,2026-05-07,Active
+12,147,Low Stock,Action required,2026-05-13,Active
+13,113,Low Stock,Stock below threshold,2026-05-05,Resolved
+14,488,Low Stock,Action required,2026-05-03,Active
+15,231,Low Stock,Action required,2026-05-10,Active
+16,311,Expiry,Medicine expiring soon,2026-05-04,Resolved
+17,470,Low Stock,Medicine expiring soon,2026-05-10,Active
+18,225,Low Stock,Stock below threshold,2026-05-06,Active
+19,354,Low Stock,Stock below threshold,2026-05-06,Active
+20,467,Expiry,Action required,2026-05-10,Resolved
+21,405,Expiry,Action required,2026-05-12,Active
+22,373,Expiry,Medicine expiring soon,2026-05-08,Resolved
+23,201,Expiry,Stock below threshold,2026-05-03,Active
+24,429,Expiry,Stock below threshold,2026-05-03,Active
+25,166,Low Stock,Stock below threshold,2026-05-09,Resolved
+26,407,Expiry,Stock below threshold,2026-05-10,Resolved
+27,428,Low Stock,Medicine expiring soon,2026-05-05,Active
+28,64,Expiry,Action required,2026-05-07,Active
+29,135,Low Stock,Medicine expiring soon,2026-05-07,Resolved
+30,266,Expiry,Medicine expiring soon,2026-05-11,Active
+31,244,Low Stock,Action required,2026-05-13,Resolved
+32,430,Low Stock,Action required,2026-05-12,Resolved
+33,49,Expiry,Action required,2026-05-13,Active
+34,484,Low Stock,Stock below threshold,2026-05-11,Resolved
+35,357,Expiry,Action required,2026-05-03,Active
+36,187,Low Stock,Action required,2026-05-12,Resolved
+37,250,Expiry,Action required,2026-05-09,Active
+38,300,Low Stock,Medicine expiring soon,2026-05-09,Active
+39,263,Expiry,Medicine expiring soon,2026-05-12,Resolved
+40,258,Expiry,Medicine expiring soon,2026-05-06,Resolved
+41,11,Low Stock,Medicine expiring soon,2026-05-04,Resolved
+42,5,Expiry,Stock below threshold,2026-05-03,Resolved
+43,426,Low Stock,Medicine expiring soon,2026-05-11,Resolved
+44,126,Low Stock,Action required,2026-05-13,Resolved
+45,284,Expiry,Medicine expiring soon,2026-05-13,Active
+46,247,Low Stock,Medicine expiring soon,2026-05-09,Active
+47,298,Low Stock,Medicine expiring soon,2026-05-10,Resolved
+48,174,Expiry,Medicine expiring soon,2026-05-05,Resolved
+49,285,Expiry,Action required,2026-05-04,Resolved
+50,25,Low Stock,Action required,2026-05-07,Active
+51,117,Low Stock,Stock below threshold,2026-05-09,Active
+52,276,Low Stock,Action required,2026-05-03,Active
+53,12,Low Stock,Stock below threshold,2026-05-04,Resolved
+54,56,Low Stock,Stock below threshold,2026-05-12,Active
+55,6,Low Stock,Medicine expiring soon,2026-05-13,Active
+56,175,Low Stock,Action required,2026-05-11,Resolved
+57,114,Expiry,Stock below threshold,2026-05-10,Resolved
+58,42,Expiry,Action required,2026-05-06,Resolved
+59,18,Expiry,Action required,2026-05-11,Resolved
+60,348,Low Stock,Medicine expiring soon,2026-05-03,Active
+61,332,Low Stock,Stock below threshold,2026-05-10,Active
+62,176,Expiry,Medicine expiring soon,2026-05-06,Resolved
+63,494,Expiry,Stock below threshold,2026-05-06,Active
+64,315,Low Stock,Action required,2026-05-05,Active
+65,270,Low Stock,Medicine expiring soon,2026-05-08,Active
+66,1,Low Stock,Medicine expiring soon,2026-05-09,Active
+67,334,Expiry,Action required,2026-05-09,Resolved
+68,4,Low Stock,Stock below threshold,2026-05-10,Active
+69,224,Expiry,Action required,2026-05-13,Active
+70,379,Expiry,Stock below threshold,2026-05-05,Resolved
+71,437,Expiry,Medicine expiring soon,2026-05-11,Active
+72,336,Low Stock,Medicine expiring soon,2026-05-03,Active
+73,119,Low Stock,Stock below threshold,2026-05-03,Active
+74,301,Low Stock,Medicine expiring soon,2026-05-07,Active
+75,181,Expiry,Action required,2026-05-06,Resolved
+76,172,Expiry,Medicine expiring soon,2026-05-11,Active
+77,308,Low Stock,Stock below threshold,2026-05-03,Resolved
+78,4,Expiry,Stock below threshold,2026-05-10,Resolved
+79,291,Expiry,Action required,2026-05-10,Resolved
+80,82,Expiry,Action required,2026-05-03,Active
+81,3,Low Stock,Medicine expiring soon,2026-05-08,Resolved
+82,230,Low Stock,Stock below threshold,2026-05-12,Resolved
+83,342,Expiry,Action required,2026-05-04,Resolved
+84,100,Expiry,Medicine expiring soon,2026-05-12,Resolved
+85,330,Expiry,Action required,2026-05-09,Active
+86,99,Low Stock,Stock below threshold,2026-05-11,Resolved
+87,197,Low Stock,Stock below threshold,2026-05-08,Resolved
+88,141,Low Stock,Action required,2026-05-06,Resolved
+89,3,Low Stock,Action required,2026-05-07,Resolved
+90,135,Low Stock,Medicine expiring soon,2026-05-03,Resolved
